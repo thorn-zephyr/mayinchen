@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Thinking effort slider",
+    "description": "Replaces the reasoning effort list in the composer model menu with a theme-aware slider. Levels match the original menu, and the Agent teamwork switch entry is preserved. Drag, click, or use arrow keys to change the thinking effort, reset to the default, and switch models. Disable the plugin to restore the original menu."
+  }
+}
