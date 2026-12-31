@@ -1,0 +1,3 @@
+- insert:
+    - id: codex-thinking-slider
+      name: '@local/codex-thinking-slider'
